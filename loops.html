@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Loops-Example</title>
+    </head>
+    <body>
+        <script>
+            let arr1 = [10,20,30,40,50];
+            for(let index in arr1){
+                document.write(index,`<br>`);
+            }
+        </script>
+       <!--<script>
+            let arr1 = [10,20,30,40,50];
+            arr1.forEach((element,index)=>{
+                document.write(element,index,`<br>`);
+            })
+        </script>-->
+       <!---- <script>
+            let obj = {
+                num1 : 200,
+                num2 : 100,
+                num3 : 50
+            };
+            for(let key in obj){
+                document.write(key,`<br>`);   //only print keys obj[key] used to print values
+            }
+        </script>-->
+        <!--<script>
+            let str = "Hello";
+            for(let char of str){
+                document.write(char,`<br>`);
+            }
+        </script>-->
+        <!--<script>                                            //for of for in
+            let arr1 = [10,20,30,40,50];
+            for(let index in arr1){
+                document.write(index,`<br>`);
+            }
+            for(let value of arr1){
+                document.write(value,`<br>`);
+            }
+        </script>-->
+        <!--<script>                           //for of with break
+            let arr1 = [10,20,30,40,50];
+            for(let value of arr1){
+                if(value==30){
+                    break;
+                }
+                document.write(value,`<br>`);
+            }
+        </script>-->
+        <!--<script>                            //for of                           
+            let arr1 = [10,20,30,40,50];
+            for(let value of arr1){
+                document.write(value,`<br>`);
+            }
+        </script>-->
+        <!--<script>                      //do while
+            let x = 5;
+            do{
+                x++;
+
+            }while(x<5);
+            document.write(x);
+            
+
+        </script>-->
+        <!--<script>
+            let choice = 0;
+            do{
+                document.write(`choice Menu :`,`<br>`);
+                document.write(`1.Addition :`,`<br>`);
+                document.write(`2.subtraction :`,`<br>`);
+                document.write(`3.Mulltiplication :`,`<br>`);
+                document.write(`4.Divivsion :`,`<br>`);
+                document.write(`5.Exit :`,`<br>`);
+                choice = Number(prompt("Enter Your Choice:"));
+
+            }while(choice!=5);
+        </script>-->
+       <!---- <script>
+            let arr1 = [10,20,30,40,50];
+            let i = 0;
+            do{
+                document.write(arr1[i],`<br>`);
+                i++;
+
+            }while(i<arr1.length);
+
+        </script>-->
+        <!--<script>
+            let arr1 = [10,20,30,40,50];
+            for(let i=0;i<arr1.length;i++){
+                document.write(arr1[i],`<br>`);
+            }
+        
+        </script>-->
+        <!--<script>
+             
+            let arr1 = [10,20,30,40,50];
+            for(let i=0;i<arr1.length;i++){
+                if(i==3){
+                    break;
+                }
+                document.write(arr1[i],`<br>`);
+            }
+        </script>-->
+        <!--<script>
+            let arr1 = [10,20,30,40,50];
+            for(let i=0;i<arr1.length;i++){
+                if(i==3){
+                    continue;
+                }
+                document.write(arr1[i],`<br>`);
+            }
+        </script>-->
+       <!---- <script>
+            let arr1 = [10,20,30,40,50];
+            for(let i=arr1.length-1;i>0;i--){
+                document.write(arr1[i],`<br>`);
+            }
+            
+        </script>-->
+        <!--<script>
+            let arr1 = [10,20,30,40,50];
+            let sum = 0;
+            for (let i=0;i<arr1.length;i++){
+                sum = sum + arr1[i];
+                
+            }
+            document.write(sum,`<br>`);
+        </script> -->
+       <!---- <script>
+            let arr1 = [10,20,30,40,50];
+            let sum = 0;
+            for(let i=0;i<arr1,length;i++){
+                sum = sum + arr1[i];
+                if(i==3){
+                    break;
+                }
+                document.write(arr1[i],`<br>`);
+            }
+        </script> -->
+    <!--<script>
+            let i=0;
+            for(;i<5;){
+                document.write(i,`<br>`);
+                i++;
+            }
+
+        </script>-->
+        <!--<script>
+            let num = 10;
+            for (let i=1;i<=10;i++){
+                document.write(`${num} x ${i}= ${num*i}`,`<br>`);
+            }
+        </script>-->
+        <!--<script>
+            let arr1 = [10,20,30,40,50];
+            let i = 0;
+            while(i<arr1.length) {
+                document.write(arr1[i], `<br>`);
+                i++;
+            }
+        
+
+        </script>-->
+        <!--<script>
+            let arr1 = [10,20,30,40,50];
+            let i = 0;
+            while(i<arr1.length){
+                document.write(arr1[i],`<br>`);
+                i++;
+                i++;
+            }
+        </script>-->
+        <!--<script>  //break
+        let arr1 = [10, 20, 30, 40, 50];
+        let i = 0;
+        while (i < arr1.length) {
+            if (i == 3) {
+            break;
+        }
+        document.write(arr1[i] , `<br>`);
+        i++;
+        }
+</script> -->
+     <!----<script>   //continue
+        let arr1 = [10, 20, 30, 40, 50];
+        let i = 0;
+        while (i < arr1.length) {
+            if (i == 2) {
+                i++;
+            continue;
+        }
+        document.write(arr1[i] + `<br>`);
+        i++;
+        }
+</script>-->
+
+  <!--<script>      //decrement
+    let arr1 = [10, 20, 30, 40, 50];
+
+    let i = arr1.length - 1;   
+
+    while (i > 0) {
+        document.write(arr1[i] + `<br>`);
+        i--;   // decrement
+    }
+ </script> -->
+ <!--<script>          //Sum with break
+    let arr1 = [10,20,30,40,50];
+    let sum = 10;
+    let i = 0;
+    while(i<arr1.length){
+        sum = sum +arr1[i];
+        if(i == 3){
+            break;
+        }
+        document.write(arr1[i]+ `<br>`);
+        i++;
+        i++;
+    }
+ </script> -->
+ <!--<script>                     // print table using while loop
+    let num = 10;
+    let i = 1;
+    while (i <=10) {
+        document.write(`${num} x ${i} = ${num * i}`,`<br>`);
+        i++;
+    }
+ </script>-->
+ 
+
+
+
+
+
+
+
+
+
+    </body>
+</html>

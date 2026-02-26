@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Functions-Example</title>
+    </head>
+    <body>
+       <!---- <script>                         add variables
+            function class_one(){
+                this.num1 = 100;
+                this.num2 = 200;
+            }
+            let obj1 = new class_one();
+            let x = obj1.num1;
+            let y=  obj1.num2;
+            let add = x + y;
+            document.write(add);
+        </script>--->
+       <!---- <script>
+            function class_one(param1,param2){
+                this.username =param1;
+                this.password =param2;
+            }
+            let obj1=new class_one(`admin`,`admin@123`);
+            let x = obj1.username;
+            let y = obj1.password;
+            x==`admin`&& y==`admin@123`? document.write(`Logi Sucess`): document.write(`Login Fail`);
+        </script>--->
+        <!--<script>                                    // add functions inside the constructor
+            function math(){
+                this.cube1=function(){                  //no parameter no return
+                    let num1 = 2;
+                    let res = num1*num1*num1;
+                    document.write(res,`<br>`); 
+                }
+                this.cube2 = function(param1){            // with parameter no return
+                    let res = param1 *param1*param1;
+                    document.write(res,`<br>`);
+                }
+                this.cube3 = function(){               //no parameter with return
+                    let num1 = 5;
+                    let res=num1* num1*num1;
+                    return res;
+                }
+                this.cube4 = function(param1){           //with parameter with return
+                    let res = param1*param1*param1;
+                    return res;
+                }
+            }
+            let obj1 = new math();                       
+            obj1.cube1();
+            obj1.cube2(10);
+            let x = obj1.cube3();
+            document.write(x,`<br>`);
+
+            let y = obj1.cube4(10);
+            document.write(y,`<br>`);
+        </script>-->
+        <!--<script>
+            function calc(){
+                this.square1=function(){                         //no parameter no return
+                    let num1 = 5;
+                    let res=num1*num1;
+                    document.write(res);
+                }
+                this.square2=function(param1){                   // with parameter no return
+                    let res=param1*param1;
+                    document.write(res);
+                }
+                this.square3=function(){                        //no parameter with return
+                    let num1 = 4;
+                    let res = num1*num1;
+                    return res;
+                }
+                this.square4=function(param1){                  // with parameter with return
+                    let res = param1*param1;
+                    return res;
+                }
+            }
+            let obj1 = new calc();
+            obj1.square1();
+            obj1.square2(3);
+            let x = obj1.square3();
+            document.write(x);
+            let y= obj1.square4(6);
+            document.write(y);
+        </script>-->
+        <!--<script>
+            function class_one(){
+
+            } 
+            class_one.prototype.msg = `welcome to js`;
+            class_one.prototype.sub = ` reactjs`;
+            let obj1 = new class_one();
+            let x = obj1.msg;
+            document.write(x );
+            let y = obj1.sub;
+            document.write(y);
+              
+        </script>-->
+        <!--<script>
+            function class_one(){
+
+            }
+            class_one.prototype.multiply1 = function(){
+                let x = 100;
+                let y = 200;
+                let res = x*y;
+                document.write(res, `<br>`);
+            }
+            class_one.prototype.multiply2 = function(param1,param2){
+                let res = param1*param2;
+                return res;
+            }
+            class_one.prototype.multiply3 = function(){
+                let num1= 10;
+                let num2 = 10;
+                let res = num1*num2;
+                return res;
+            }
+            class_one.prototype.multiply4 = function(param1,param2){
+                let res =param1*param2 ;
+                document.write(res);
+            }
+            let obj1 = new class_one();
+            obj1.multiply1();
+            let x =obj1. multiply2(100,200);
+            document.write(x);
+            let y = obj1.multiply3();
+            document.write(y);
+            obj1.multiply4(100,200);
+        </script>-->
+        <!--<script>
+            function class_one(){
+
+            } 
+            class_one.prototype.x = "ReactJs";
+            function class_two(){
+
+            }
+            class_two.prototype=Object.create(class_one.prototype);
+            class_two.prototype.y = "Nodejs";
+            function class_three(){
+
+            }
+            class_three.prototype=Object.create(class_two.prototype);
+            class_three.prototype.z ="Mysql";
+            let obj1 = new class_three();
+            let msg1 = obj1.x;
+            document.write(msg1,`<br>`);
+
+            let msg2 = obj1.y;
+            document.write(msg2,`<br>`);
+
+            let msg3 = obj1.z;
+            document.write(msg3, `<br>`);
+        </script>-->
+        <script>
+
+            function class_one(){
+
+            } 
+            class_one.prototype.function_one = function(){
+                        document.write("Frontend",`<br>`);
+            };
+            function class_two(){
+            }
+                     class_two.prototype=Object.create(class_one.prototype);
+                      class_two.prototype.function_two = function(param1){
+                        document.write(param1,`<br>`);
+                      };
+
+               
+            function class_three(){
+
+            }
+            class_three.prototype=Object.create(class_two.prototype);
+            class_three.prototype.function_three = function(){
+                document.write("Backend",`<br>`);
+            };
+            function class_four(){}
+                class_four.prototype=Object.create(class_three.prototype);
+                class_four.prototype.function_four = function(param2){
+                    document.write(param2,`<br>`);
+                
+            };
+            let obj1 = new class_four();
+             obj1.function_one();
+
+            obj1.function_two("HTML");
+            obj1.function_three();
+            obj1.function_four("NodeJs");
+            
+        
+        </script>
+    </body>
+</html>

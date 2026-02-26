@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JSON</title>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    </head>
+    <body>
+        <!--<script>
+            let obj1 = {
+                num1 :200,
+                num2 :100
+            };
+            //solution1:      dot
+            let e1 = obj1.num1;
+            document.write(e1,`<br>`);
+
+            let e2 = obj1.num2;
+            document.write(e2,`<br>`);
+            //solution2: square brackets
+            let x1 = obj1["num1"];
+            document.write(x1,`<br>`);
+
+            let x2 = obj1["num2"];
+            document.write(x2,`<br>`);
+            //solution3:   destructuring
+            let {num1,num2} = obj1;
+            document.write(num1,num2,`<br>`);
+            //solution4:for..in loop
+            for(let key in obj1){
+                document.write(obj1[key]);
+            }
+
+        </script>-->
+        <!--<script>
+            let obj1 = {
+                key1 : 200,
+                key2 :100,
+                key3 :50,
+                key4 :10
+            };
+            let{key1,...obj2} = obj1;
+            let {key2,key3,...obj3} = obj2;
+            let {key4} =obj3;
+            document.write(key1,key2,key3,key4);
+        </script>-->
+       <!----<script>
+            let obj1 = {
+                key1:200
+            };
+            let obj2 = {
+                key2:100
+            };
+            let obj3 = {
+                key3:50
+            };           
+            //spread operator latest approach
+            let new_obj1 = {...obj1,...obj2,...obj3};
+            console.log(new_obj1);
+             //assign old approach
+            let new_obj2 = Object.assign(obj1,obj2,obj3);
+            console.log(new_obj2);
+        </script>-->
+        <!--<script>
+            let obj1 = {
+                key1 : `JS`,
+                key2 : `NodeJS`,
+                key3 : `MongoDB`
+            };
+            let arr1 = Object.keys(obj1);
+            console.log(arr1);
+
+            let arr2 = Object.values(obj1);
+            console.log(arr2);
+        </script>-->
+       <!----<script>
+            let obj1 = {
+                key1 : {
+                    key2 : {
+                        msg : `Hello`
+                    }
+                },
+                key2 : {
+                    key3 : {
+                        key3 :{
+                            msg : `JS!!!`
+                        }
+                    }
+                },
+                key3 : [10,20,30,40,50],
+                key4 : {
+                    arr :[100,200,300,400,500]
+                },
+                key5 : [{"pname":"Mobile"},{"pname":"Watch"},{"pname":"Laptop"}]
+            };
+            //let {key1} = obj1;
+            //let {key2} = key1;
+            //let {msg}  = key2
+            //document.write(msg);
+
+           // let {key2} = obj1;
+           // let {key3:x} = key2;
+            //let {key3} = x;
+            //let {msg} = key3;
+            //document.write(msg);
+            //let  {key3} = obj1;
+            //key3.forEach((element,index)=>{
+                //document.write(element,index);
+            //})
+
+           // let {key4} = obj1;
+           // let {arr} = key4;
+           // arr.forEach((element,index)=>{
+                //document.write(element,index);
+           // })
+
+           //let {key5} = obj1;
+           //let x = key5[0];
+           //let {pname} = x;
+           //document.write(pname);
+
+           //let {key5} = obj1;
+           //let y = key5[1];
+           //let {pname} = y;
+           //document.write(pname);
+
+           let {key5} = obj1;
+           let z = key5[2];
+           let {pname} = z;
+           document.write(pname);
+
+
+
+
+        </script>-->
+       <!---- <script>
+            let obj1 = {
+                db_call1 : function(){
+                    document.write(`DB Call Soon!!`);
+                },
+                db_call2 : function(param1){
+                    return `welcome to ${param1}`
+                },
+                db_call3 : function(param1){
+                    document.write(`welcome to ${param1}`)
+                          
+                },
+
+            };
+            obj1.db_call1();
+            let res = obj1.db_call2(`JSON`);
+            document.write(res);
+            obj1.db_call3("function")
+            </script>-->
+           <!---- <script>
+                let db = { 
+                    mongodb1 : (param1)=>{                             //with param no return
+                        document.write(`welcome to ${param1}`);
+                    },
+                    mongodb2 : ()=>{                                //no param no return
+                        document.write(`MongoDB!!`);
+                    },
+                    mongodb3 : (param1)=>{                        // with param with return
+                        return `welcome to ${param1}`
+                    },
+                    
+                };
+                db.mongodb1("Mern")
+                db.mongodb2();
+                let res = db.mongodb3(`DataBase`);
+                document.write(res);
+            </script>-->
+            <!--<script>
+                let emps = [{"eid":111,"ename":"Emp1","eimg":"https://reqres.in/img/faces/1-image.jpg"},
+                            {"eid":222,"ename":"Emp2","eimg":"https://reqres.in/img/faces/2-image.jpg"},
+                            {"eid":333,"ename":"Emp3","eimg":"https://reqres.in/img/faces/3-image.jpg"},
+                            {"eid":444,"ename":"Emp4","eimg":"https://reqres.in/img/faces/4-image.jpg"},
+                            {"eid":555,"ename":"Emp5","eimg":"https://reqres.in/img/faces/5-image.jpg"}];
+                            document.write(`<table border ="1"
+                                                     align ="center"
+                                                    cellpadding="10"
+                                                    cellspacing="10">
+                                                    <tr>
+                                                        <th>eid</th>
+                                                        <th>ename</th>
+                                                        <th>eimg</th>
+                                                        </tr>`);
+                            emps.forEach((element,index)=>{
+                                document.write(`<tr>
+                                    <td>${element.eid}</td>)
+                                    <td>${element.ename}</td>
+                                    <td>
+                                        <img src = ${element.eimg} alt = "Employee" width =" 50">
+                                        </td>
+                                        </tr>`);
+                                
+                            });
+                            document.write(`</table>`);                       
+                        
+            </script>-->
+            <!--<script>
+                let obj1 = {
+                    key1 : `Hello`,
+                    key2 : `JS`,
+                    key3 : `ReactJS`
+                };
+                delete obj1.key1;
+                console.log(obj1);
+                let res1 = obj1.hasOwnProperty("key2");
+                console.log(res1);
+
+                let res2 = obj1.hasOwnProperty("key1");
+                console.log(res2);
+            </script>-->
+           <!---- <script>
+                let obj1 = {"key1":"Hello"};
+                console.log(typeof obj1);
+                let str = JSON.stringify(obj1);
+                console.log(typeof str);
+                let obj2 = JSON.parse(str);
+                console.log(typeof obj2); 
+            </script>-->
+            <!--<script>
+                let obj1 = {
+                    key1 : 1000
+                };
+                Object.freeze(obj1);
+                //read
+                console.log(obj1);
+                //add 
+                obj1.key2 = 200;
+                console.log(obj1);
+                    // update
+                obj1.key3 = 100;
+                console.log(obj1);
+                // delete
+                 delete obj1.key1;
+                console.log(obj1);
+
+            </script>-->
+            <!--<script>
+                let obj1 = {
+                    key1 : 100
+                };
+                Object.seal(obj1);
+                //read
+                console.log(obj1);
+                //update
+                obj1.key1 = 1000;
+                console.log(obj1);
+                //add
+                obj1.key2 = 200;
+                console.log(obj1);
+
+                //delete
+                 delete obj1.key1;
+                console.log(obj1);
+
+            </script>-->
+           <!---- <script>
+                let obj1 = {
+                    key1 : 1000
+                };
+                Object.defineProperty(obj1,"key2",{
+                    value:2000,
+                    writable:false,                              //writable for modification/updation
+                    configurable:false,                          //configurable for deletion
+                    enumerable: false                            //enumerable for whether we see the the key or not 
+
+                });
+                console.log(obj1);
+                obj1.key2 = 200;
+                console.log(obj1);
+                delete obj1.key2;
+                console.log(obj1);
+                let arr1 = Object.keys(obj1);
+                console.log(arr1);
+
+
+                Object.defineProperty(obj1,"key3",{
+                    value:3000,
+                    writable:true,
+                    configurable:true,
+                    enumerable: true
+
+                });
+                console.log(obj1);
+                obj1.key3 = 300;
+                console.log(obj1);
+                delete obj1.key3;
+                console.log(obj1);
+                let arr2 = Object.keys(obj1);
+                console.log(arr2);
+
+            </script>-->
+           <!----- <script>
+                let obj1 = {
+                    key1 :1000
+                };
+                Object.defineProperties(obj1,{
+                    key2 :{value:2000,writable:false,configurable:false,enumerable:false},
+                    key3:{value:3000,writable:false,configurable:true,enumerable:false}
+                });
+                console.log(obj1);
+                console.log(Object.keys(obj1));
+                delete obj1.key2;
+                console.log(obj1);
+            </script>-->
+                <!--<button id = "btn">ClickMe</button>
+                <br>
+                <div id="output"></div>-->
+                <!--<script>
+                    $("#btn").click(function(){
+                        console.log("Hello");
+                        $.ajax({
+                            url:"https://jsonplaceholder.typicode.com/users",
+                            method:"GET",
+                            success:function(data){
+                                console.log(data);
+                                $("#output").html(JSON.stringify(data));
+                            },
+                            error: function(err){
+                                console.log(err);
+                            }
+                        });
+                    })
+                </script>-->
+                <!--<script>
+                    let obj1={
+                        key1:1000
+                    };
+                    let obj2={
+                        key2:2000
+                    };
+                    let obj3={
+                        key3:3000
+                    };
+                    let new_obj1={...obj1,...obj2,...obj3};
+                    console.log(new_obj1);
+                    let new_obj2= Object.assign(obj1,obj2,obj3);
+                    console.log(new_obj2);
+                </script>-->
+                <!--<script>
+                    let obj1={
+                        key1:1000
+                    };
+                    let obj2={
+                        //key1:1000,
+                        ...obj1,
+                        key2:500
+                    };
+                    let obj3={
+                        //key1:1000,
+                        //key2:500,
+                        ...obj2,
+                        key3:100
+                    };
+                    console.log(obj3);
+                </script>-->
+                <!--<script>
+                    let obj1 ={
+                        key1:100,
+                        key1:500
+                    };
+                    console.log(obj1);
+                </script>-->
+                <script>
+                    let obj1 = {
+                        key1:100,
+                        key2:500
+                    };
+                    console.log(obj1);
+                </script>
+
+    </body>
+</html>

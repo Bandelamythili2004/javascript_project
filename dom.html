@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Dom</title>
+        <style>
+            .success{
+                color: green;
+            }
+            .error{
+                color:red;
+            }
+        </style>
+    </head>
+    <body>
+          <fieldset>
+            <legend>LOGIN FORM</legend>
+            <input type="text" id="uname" placeholder="enter user name">
+            <br><br>
+            <input type="password" id="upwd" placeholder="enter password">
+            <br><br>
+            <button onclick="login()">Login</button>
+            <br><br>
+            <h1 id="res"></h1>
+        </fieldset>
+        <script>
+            let login = ()=>{
+                let x = document.getElementById("uname").value;
+                let y = document.getElementById("upwd").value;
+                let res = document.getElementById("res");
+                res.classList.remove("success","error");
+                if(x == "admin" && y == "admin@12"){
+                    res.classList.add("success");
+                    res.innerHTML = "Login Success";
+                }else{
+                    res.classList.add("error");
+                    res.innerHTML = "Login Fail";
+                }
+            }
+            </script> 
+
+        <!--<h1 id="my_h1"></h1>-->
+       <!---- <h1 id="my_h1"></h1>-->
+       <!-- <fieldset>
+        <legend>CALCULATOR</legend>
+        <input type="number" id="num1" placeholder="enter first number">
+        <br><br>
+        <input type="number" id="num2" placeholder="enter second number">
+        <br><br>
+        <input type="number" id="res" placeholder="result here">
+        <br><br>
+        <button onclick="add()">Add</button>
+        <button onclick="sub()">Sub</button>
+        <button onclick="mul()">Mul</button>
+        <button onclick="div()">Div</button>
+       </fieldset>
+       <script>
+        let add = ()=>{
+            let x = parseInt(document.getElementById("num1").value);
+            let y = parseInt(document.getElementById("num2").value);
+            let z = x+y;
+            document.getElementById("res").value = z
+        };
+
+        let sub = ()=>{
+            let x = parseInt(document.getElementById("num1").value);
+            let y = parseInt(document.getElementById("num2").value);
+            let z = x-y;
+            document.getElementById("res").value = z
+        };
+
+        let mul = ()=>{
+            let x = parseInt(document.getElementById("num1").value);
+            let y = parseInt(document.getElementById("num2").value);
+            let z = x*y;
+            document.getElementById("res").value = z
+        };
+
+        let div = ()=>{
+            let x = parseInt(document.getElementById("num1").value);
+            let y = parseInt(document.getElementById("num2").value);
+            let z = x/y;
+            document.getElementById("res").value = z
+        };
+
+       </script> -->
+        <!--<script>
+           // let x = document.getElementById("my_h1");
+            //x.innerHTML = "welcome";
+            let x = document.getElementById("my_h1");
+            x.innerHTML = "<i>Welcome</i>";
+            //x.innerText = "<i>welcome</i>";
+        
+        </script>-->
+        <!-- <p></p>
+        <p></p>
+        <p></p>
+        <script>
+            let all_p = document.getElementsByTagName("p");
+            //all_p[0].innerHTML = "ReactJs";
+            //all_p[1].innerHTML = "NodeJS";
+            //all_p[2].innerHTML = "MongoDb";
+            for(let p of all_p){
+                p.innerHTML = "JAVASCRIPT";
+            }
+        </script> -->
+        <!-- <h1></h1>
+        <h1></h1>
+        <h1></h1>
+        <h2></h2>
+        <h2></h2>
+        <h2></h2>
+        <script>
+            let all_h1 = document.getElementsByTagName("h1");
+            all_h1[0].innerHTML = "React";
+            all_h1[1].innerHTML = "node";
+            all_h1[2].innerHTML = "mongodb"
+            for(let h1 of all_h1){
+                h1.innerHTML = "javascript";
+            }
+        </script> -->
+        <!-- <p class="c1"></p>
+        <p class="c1"></p>
+        <p class="c1"></p>
+        <p class="c2"></p>
+        <p class="c2"></p>
+        <p class="c2"></p>
+        <script>
+            let all_c1 = document.getElementsByClassName("c1");
+            for(let c1 of all_c1){
+                c1.innerHTML = "frontend";
+            }
+
+            let all_c2 = document.getElementsByClassName("c2");
+            for(let c2 of all_c2){
+                c2.innerHTML = "backend";
+            }
+        </script> -->
+        <!-- <p></p>
+        <p></p>
+        <p></p>
+        <p id="id1"></p>
+        <p id="id1"></p>
+        <p id="id1"></p>
+        <p class="c1"></p>
+        <p class="c1"></p>
+        <p class="c1"></p>
+        <script>
+            let first_p = document.querySelector("p");
+            first_p.innerHTML = "hello";
+            let first_id1 = document.querySelector("#id1");
+            first_id1.innerHTML = "ReactJS";
+            let first_c1 = document.querySelector(".c1");
+            first_c1.innerHTML = "js!!!";
+        </script> -->
+        <!-- <p></p>
+        <p></p>
+        <p></p>
+        <p id="id1"></p>
+        <p id="id1"></p>
+        <p id="id1"></p>
+        <p class="c1"></p>
+        <p class="c1"></p>
+        <p class="c1"></p>
+        <script>
+            let all_p = document.querySelectorAll("p");
+            for(let p of all_p){
+                 p.innerHTML = "hello";
+            }
+           
+            let all_id1 = document.querySelectorAll("#id1");
+            for(let p of all_id1){
+                p.innerHTML = "Dom";
+            }
+            
+            let all_c1 = document.querySelectorAll(".c1");
+            for(let p of all_c1){
+                p.innerHTML = "js!!!";
+
+            }
+            
+        </script> -->
+        <!-- <h1></h1>
+        <h1></h1>
+        <h1 class="c1"></h1>
+        <h1 class="c1"></h1>
+        <h1 id="id1"></h1>
+        <h1 id="id1"></h1> -->
+        <!-- <script>
+            let all_h1 = document.querySelectorAll("h1");
+            for(let h1 of all_h1){
+                h1.innerHTML = "hello";
+            }
+           
+            let all_c1 = document.querySelectorAll(".c1");
+            for(let h1 of all_c1){
+                h1.innerHTML = "Javascript";
+            }
+             let all_id1 = document.querySelectorAll("#id1");
+            for(let h1 of all_id1){
+                h1.innerHTML =  "welcome";
+            }
+        </script> -->
+        <!-- <script>
+            let first_h1 = document.querySelector("h1");
+            first_h1.innerHTML = "hello";
+            let first_id1 = document.querySelector("#id1");
+            first_id1.innerHTML = "ReactJS";
+            let first_c1 = document.querySelector(".c1");
+            first_c1.innerHTML = "js!!!";
+        </script> -->
+        <!-- <h1>Hello,CareerIT</h1>
+        <script>
+            let h1  = document.querySelector("h1");
+            h1.setAttribute("class","success");
+            console.log(h1.hasAttribute("class"));
+            console.log(h1.getAttribute("class"));
+            h1.removeAttribute("class");
+        </script> -->
+        <!-- <h1 id = "id1"></h1>
+        <script>
+            let h1 = document.querySelector("h1");
+            h1.setAttribute("id","success")
+            console.log(h1.hasAttribute("id"));
+            console.log(h1.getAttribute("id"));
+            h1.removeAttribute(id);
+        
+        </script> -->
+        <!-- <div></div>
+        <script>
+            let div = document.querySelector("div");
+            let h1 = document.createElement("h1");
+            h1.innerHTML = "Hello";
+            div.appendChild(h1);
+            let h2 =document.createElement("h2");
+            h2.innerHTML = "js";
+            div.appendChild(h2);
+            let p = document.createElement("p");
+            p.innerHTML = "react";
+            div.insertBefore(p,h2);
+            let xerox_h1 = h1.cloneNode(true);
+            div.appendChild(xerox_h1);
+            div.removeChild(p)
+        </script> -->
+         <!-- <div></div>
+        <script>
+            let div = document.querySelector("div");
+            let h1 = document.createElement("h1");
+            h1.innerHTML = "Hello";
+            div.appendChild(h1);
+
+            let h2 =document.createElement("h2");
+            h2.innerHTML = "js";
+            div.appendChild(h2);
+
+            let h3 = document.createElement("h3");
+            h3.innerHTML = "react";
+            div.appendChild(h3);
+
+            let h4 = document.createElement("h4");
+            h3.innerHTML = "mongodb";
+            div.appendChild(h4);
+
+            let h5 = document.createElement("h5");
+            h5.innerHTML = "sql";
+            div.appendChild(h5);
+
+            let h6 = document.createElement("h6");
+            h6.innerHTML = "mysql";
+            div.appendChild(h6);
+            
+            let xerox_h1 = h1.cloneNode(true);
+            div.appendChild(xerox_h1);
+            let xerox_h2 = h2.cloneNode(true);
+            div.appendChild(xerox_h2);
+            div.removeChild(h5,h6)
+        </script>  -->
+        <!-- <h1></h1>
+        <button>Click Me</button>
+        <script>
+            let btn = document.querySelector("button");
+            btn.addEventListener("click",()=>{
+                document.querySelector("h1").innerHTML="hello";
+            });
+        </script> -->
+         <!-- <button id="loginBtn">Login</button>
+        <button id="disableBtn">Disable</button>
+        <script>
+            let loginBtn = document.getElementById("loginBtn");
+            let disableBtn = document.getElementById("disableBtn");
+
+            function login(){
+                alert("Hello");
+            }
+            loginBtn.addEventListener("click",login);
+            disableBtn.addEventListener("click",()=>{
+                loginBtn.removeEventListener("click",login);
+                console.log("Event Removed");
+            }); 
+        </script> -->
+        <!-- <button id="sbm_btn">Submit</button>
+        <script>
+            let sbm_btn = document.getElementById("sbm_btn");
+            sbm_btn.addEventListener("click",()=>{
+                document.write("Form Submitted Successfully");
+            });
+            setTimeout(()=>{
+                sbm_btn.dispatchEvent(new Event("click"));
+            },2000);o
+        </script> -->
+        <!-- <button>Custom</button>
+        <script>
+            let CareerITEvent = new CustomEvent("courseEvent", {
+                detail: {
+                    course:"Mern Stack",
+                    completion : "05-jan-2026"
+                }
+            });
+            let btn = document.querySelector("button");
+            btn.addEventListener("courseEvent",(event)=>{
+                console.log(event);
+                console.log(event.detail);
+                console.log(event.detail.course);
+                console.log(event.detail.completion);
+            });
+            btn.addEventListener("click",()=>{
+                btn.dispatchEvent(CareerITEvent);
+            });
+        </script> -->
+        <!-- <div></div>
+        <script>
+            let h1 = document.createElement("h1");
+            let content = document.createTextNode("Hello");
+            h1.appendChild(content);
+            let div = document.querySelector("div");
+            div.appendChild(h1);
+
+        </script> -->
+
+        
+
+
+    </body>
+</html>

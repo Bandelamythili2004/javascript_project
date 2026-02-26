@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form validations</title>
+        <link rel="stylesheet" href="forms.css">
+        <script src="forms.js"></script>
+    </head>
+    <body>
+        <form name="regForm" onsubmit="return register()">
+            <table>
+                <!--first name-->
+                <tr>
+                    <td>First Name</td>
+                    <td>
+                        <input type="text" name="fname" placeholder="enter first name">
+                    </td>
+                    <td>
+                        <span id="fname_errors"></span>
+                    </td>
+                </tr>
+
+                <!--last name-->
+                <tr>
+                    <td>Last Name</td>
+                    <td>
+                        <input type="text" name="lname" placeholder="enter last name">
+                    </td>
+                    <td>
+                        <span id="lname_errors"></span>
+                    </td>
+                </tr>
+
+                <!--password name-->
+                <tr>
+                    <td>Password Name</td>
+                    <td>
+                        <input type="pasword" name="upwd" placeholder="enter password">
+                    </td>
+                    <td>
+                        <span id="upwd_errors"></span>
+                    </td>
+                </tr>
+                
+
+                <!--email-->
+                <tr>
+                    <td>Email</td>
+                    <td>
+                        <input type="email" name="uemail" placeholder="enter email">
+                    </td>
+                    <td>
+                        <span id="uemail_errors"></span>
+                    </td>
+                </tr>
+
+                <!--Mobile Number-->
+                <tr>
+                    <td>Mobile Number</td>
+                    <td>
+                        <input type="number" name="umobile" placeholder="enter mobile number">
+                    </td>
+                    <td>
+                        <span id="umobile_errors"></span>
+                    </td>
+                </tr>
+                <!--submit-->
+                <tr>
+                    <td>
+                        <input type="submit" value="Register">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>

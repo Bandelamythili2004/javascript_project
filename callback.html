@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CallBack Example</title>
+    </head>
+    <body>
+       <!---- <script>
+            let addition = (num)=>{
+                return new Promise((resolve,reject)=>{
+                    resolve(num+5);
+                });
+            }
+            let subtraction = (num)=>{
+                return new Promise((resolve,reject)=>{
+                    resolve(num-3);
+                })
+            }
+            let multiplication = (num)=>{
+                return new Promise((resolve,reject)=>{
+                    resolve(num*5);
+                })
+            }
+            let division = (num)=>{
+                return new Promise((resolve,reject)=>{
+                    resolve(num/7)
+                })
+            }
+            addition(5).then((posRes)=>{
+                return subtraction(posRes)
+            }).then((posRes)=>{
+                return multiplication(posRes);
+            }).then((posRes)=>{
+                return division(posRes); 
+            })
+            .then((posRes)=>{
+                document.write(posRes);
+            }).catch((errRes)=>{
+                document.write(errRes);
+            }).finally(()=>{
+                document.write("Promise Finishd");
+            });
+        </script>-->
+       <!---- <script>
+            let p1 = new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve("Frontend")
+                },5000);
+            });
+             let p2 = new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve("Backend")
+                },10000);
+            });
+             let p3 = new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve("Database")
+                },15000);
+            });
+            //Promise.all([p1,p2,p3])
+            Promise.race([p1,p2,p3])
+            .then((posRes)=>{
+                document.write(posRes);
+            }).catch((errRes)=>{
+                document.write(errRes);
+            }).finally(()=>{
+                document.write("All Promises are Resolved!!!");
+            });
+        </script>-->            
+        <!--<script>                                          24/12/25
+            let p1 = new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve("Promise1");
+                },5000);
+            });
+            let p2 = new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    reject("Error");
+                },10000);
+            });
+            let p3 = new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve("Promise3");
+                },15000);
+            });
+            Promise.allSettled([p1,p2,p3]).then((posRes)=>{
+                document.write(posRes);
+            });
+
+        </script>--->
+       <!---- <script>
+            let x = new Promise((resolve,reject)=>{
+                reject("Error");
+            });
+            let y = new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve("Hello");
+                },5000);
+            });
+            let z = new Promise((resolve,reject)=>{
+                reject("Error");
+            });
+            Promise.any([x,y,z]).then((posRes)=>{
+                document.write(posRes);
+            });
+
+        </script>-->
+       
+    </body>
+
+</html>

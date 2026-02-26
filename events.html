@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Event Bubbling & Event capturing</title>
+        <!-- <style>
+            .parent{
+                width: 300px;
+                height: 100px;
+                background-color: lightblue;
+
+            };
+            .child{
+                background-color: lightcoral;
+            };
+            .subchild{
+                background-color: palevioletred;
+            }
+        </style> -->
+    </head>
+    <body>
+        <div class="parent">
+            parent
+            <div class="child">
+                child
+                <div class="subchild">
+                    subchild
+                </div>
+            </div>
+        </div>
+        <!-- <script>
+            let parent = document.querySelector(".parent");
+            let child = document.querySelector(".child");
+            let subchild = document.querySelector(".subchild");
+            parent.addEventListener("click",()=>{
+                console.log("parent Clicked");
+            });
+            child.addEventListener("click",(event)=>{
+                event.stopPropagation();
+                console.log("child clicked");
+            });
+            subchild.addEventListener("click",()=>{
+                console.log("subchild clicked");
+            });
+        </script> -->
+        <script>
+            let parent = document.querySelector(".parent");
+            let child = document.querySelector(".child");
+            let subchild = document.querySelector(".subchild");
+            parent.addEventListener("click",()=>{
+                console.log("parent Clicked");
+            },true);
+            child.addEventListener("click",(event)=>{
+                //event.stopPropagation();
+                console.log("child clicked");
+            },true);
+            subchild.addEventListener("click",()=>{
+                console.log("subchild clicked");
+            },true);
+        </script>
+    </body>
+</html>

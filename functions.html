@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Function-Example</title>
+    </head>
+    <body>
+
+        <!--<script>
+            function greet(){
+                document.write(`Welcome to function declaration`);
+            }
+            greet();
+        </script>-->
+
+       <!---- <script>
+           let greet= function(){
+                document.write(`Welcome to function expression`);
+            }
+            greet();
+        </script>-->
+
+         <!--<script>
+           let greet  =()=>{
+                document.write(`Welcome to arrow function`);
+            }
+            greet();
+        </script>-->
+       <!---- <script>
+            let test_func = ()=>{
+                let str1 = `welcome`;
+                let str2 = `js`;
+                document.write(`${str1} to ${str2}`);
+            }
+            test_func();
+        </script>-->
+       <!---- <script>                    //declaration
+            function test_func(){
+                 str1 =  `welcome`;
+                 str2 = `declaration`;
+                document.write(`${str1} to ${str2}`);
+            }
+            test_func();
+        </script>-->
+         <!--<script>                           //expression
+            let test_func=function(){
+                 str1 =  `welcome`;
+                 str2 = `expression`;
+                document.write(`${str1} to ${str2}`);
+            }
+            test_func();
+        </script>--->
+       <!---- <script>                            //expression
+            let wish = function(){
+                let arr1 = [10,20,30,40,50];
+                for(let i = 0;i<arr1.length;i++){
+                    document.write(arr1[i],`<br>`);
+                }
+
+            }
+            wish();
+        </script>-->
+         <!--<script>                       //declaration
+            function wish(){
+                let arr1 = [20,40,60,80];
+                for(let i = 0;i<arr1.length;i++){
+                    document.write(arr1[i],`<br>`);
+                }
+
+            }
+            wish();
+        </script>-->
+
+       <!---- <script>                            //arrow function
+            let wish =()=>{
+                let arr1 = [30,60,90,120];
+                for(let i = 0;i<arr1.length;i++){
+                    document.write(arr1[i],`<br>`);
+                }
+
+            }
+            wish();
+        </script>-->
+
+        
+        <!--<script>
+            let find_even = ()=>{
+                let num = 10;
+                if(num%2 == 0)
+                document.write("Even !!!");
+            else
+                document.write("Odd !!!");
+            }
+            find_even();
+        </script>-->
+        <!--<script>                          // function declaration
+           function  find_even (){
+            let num = 10;
+                if(num%2 == 0)
+                document.write("Even !!!");
+            else
+                document.write("Odd !!!");
+            }
+            find_even();
+        </script>-->
+        <!--<script>
+            letfunction = find_even()
+            let num = 10;
+                if(num%2 == 0)
+                document.write("Even !!!");
+            else
+                document.write("Odd !!!");
+            
+            find_even();
+        </script>-->
+       <!----<script>                            //no parameter and no return type
+            let addition = ()=>{
+                let num1 = 100;
+                let num2 = 200;
+                let res = num1 + num2;
+                document.write(res);
+            }
+            addition();
+        </script>-->
+       <!---- <script>                              //no parameter with return type
+            let addition = ()=>{
+                let num1 = 100;
+                let num2 = 200;
+                let res = num1 + num2;
+                return res;
+            }
+            let x = addition();
+            document.write(x);
+        </script>-->
+        <!--<script>                              //with parameter no return type
+            let addition = (x,y)=>{
+                let res = x + y;
+                document.write(res);
+
+            }
+            addition(300,100);
+        </script>-->
+        <!--<script>                                  //with parameter with return type
+            let addition = (x,y)=>{
+                let res = x + y;
+                return res;
+
+            }
+            let x = addition(300,400);
+            document.write(x);
+        </script>-->
+        <!--<script>
+            let dbConn = (username,password)=>{
+                let res=""
+                if(username == "admin" && password == "admin@123"){
+                    res = "MongoDb Connection Object Soon";
+                }else{
+                    res = "Auth Failed";
+                }
+                return res;
+            } 
+            let connection = dbConn("admin","admin@123");
+            document.write(connection);
+       </script>-->
+       <!--<script>
+        let getTime = ()=>{
+            return new Date().toLocaleTimeString();
+        }
+        let test_func = (param1,param2=getTime())=>{
+            document.write(`${param1},${param2}`,`<br>`);
+        }
+        test_func("Hello");
+        test_func("Employee Logged In");
+        test_func("Developer 1 Logged in");
+        test_func("Manager Logged In");
+       </script>-->
+      <!----<script>
+        let test_func =(param1=10,param2=param1)=>{
+            document.write(param1*param2,`<br>`);
+        }
+        test_func();
+        test_func(100);
+        test_func(undefined);
+        test_func(null);
+       </script>--->
+       <!--<script>
+        let test_func = (...param1) => {
+            console.log(param1);
+        }
+        test_func(10,20,30,40,50);
+        test_func(`HTML`,`CSS`,`JAVASCRIPT`,`NODE`);
+        test_func();
+        test_func(undefined,null,undefined);
+       </script>-->
+       <!--<script>
+        let test_func = (param1,param2,...param3) => {
+            console.log(param1,param2,param3);
+        }
+        //test_func();
+        //test_func(100);
+        //test_func(undefined,undefined,undefined);
+        //test_func(null,null,null);
+        //test_func(10,10,10,20,30,40,50);
+
+       </script>--> 
+       <!--<script>
+        let test_func = (...param1,...param2)=>{
+
+        }//error
+       </script>-->
+       <!--<script>
+        let test_func = (...param1,param2,param3=`hello`)=>{
+
+        }//error
+       </script>--->
+       <!--<script>
+        fuinction test_func(){
+            console.log(this);
+        }
+        test_func(); //window
+       </script>--->
+       <!--<script>
+        "use strict"
+        function  test_func(){
+            console.log(this);
+        }
+        test_func(); //undefined
+       </script>-->
+       <!--<script>
+        let obj = {
+            "name": "careerIt",
+            greet(){
+                console.log(this.name)
+            }
+        };
+        obj.greet();//careerIt
+       </script>-->
+       <!--<script>
+        let obj = {
+            "name":"careerit",
+            "greet":()=>{
+                console.log(this.name);
+            }
+        }
+        obj.greet();
+       </script>-->
+       <!--<script>
+        function test_func(param1,param2,param3){
+            console.log(this.num+param1+param2+param3);
+        }
+        let obj = {
+            num:1000
+        } //call()
+        //test_func.call(obj,2000,3000,4000);
+        //apply()
+        //let arr1 = [2000,3000,4000];
+        //test_func.apply(obj,arr1);
+        //bind()
+        let new_func = test_func.bind(obj);
+        new_func(2000,3000,4000);
+       </script>-->
+       <!--<script>
+        let test_func = ()=>document.write(`Hello`);
+        test_func();
+       </script>-->
+       <!--<script>
+        let test_func = ()=>1000;
+         let x = test_func();
+         document.write(x);   
+        
+       </script>-->
+       <!--<script>
+        let square = num1=>num1*num1;
+        let x = square(10);
+        document.write(x);
+       </script>-->
+      <!---- <script>               //300
+        addition();
+        function addition(){
+        let num1=100;
+        let num2=200;
+        let res=num1+num2;
+        document.write(res);
+        }
+    </script>-->
+       <!--<script>               //error
+        addition();
+        let addition =function(){
+            let num1 = 100;
+            let num2 = 200;
+            let res = num1+num2;
+            document.write(res);
+        }
+       </script>-->
+       <!--<script>                   //error
+        addition();
+        let addition =()=>{
+            let num1 = 100;
+            let num2 = 200;
+            let res = num1+num2;
+            document.write(res);
+        }
+       </script>-->
+       <!--<script>
+        function test_func(){
+            console.log(arguments);
+            console.log(Array.isArray(arguments));
+            let arr1 = Array.from(arguments);
+            console.log(arr1);
+            
+        }
+        test_func(10,20,30,40,50);
+       </script>-->
+       <!--<script>                                //10,20,30,40,50
+        let test_func=function (){
+            console.log(arguments);
+            console.log(Array.isArray(arguments));
+            let arr1=Array.from(arguments);
+            console.log(arr1);
+        }
+        test_func(10,20,30,40,50);
+       </script>--->
+       <!--<script>
+        let test_func=()=>{
+            console.log(arguments);
+            console.log(Array.isArray(arguments));
+            let arr1=Array.from(arguments);
+            console.log(arr1);
+        }
+        test_func(10,20,30,40,50);                 //Reference error argument error
+       </script> -->  
+      <!----<script>
+        function test_func(param1,param2){
+            console.log(param1,param2,arguments);
+        }
+        test_func(10,20,30,40,50);                  //param1=10 param2=20 arguments=10 20 30 40 50
+       </script> -->  
+       <!--<script>                                  //23/12/25
+        let test_func = (param1)=>{
+            param1();
+        }
+        test_func(()=>{
+            document.write(`welcome to callbacks`);
+        });
+       </script> -->
+       <!--<script>
+        let test_func = (param1,param2,param3)=>{
+            param1();
+            param2();
+            param3();
+
+        }
+        test_func( ()=>{
+            document.write(`ReactJs`);
+        },()=>{
+            document.write(`Nodejs`);
+        },()=>{
+            document.write(`Mongodb`);
+        });
+       </script> -->
+       <script>
+        let addition = (num,callback)=>{
+            callback(num+5,false);
+        }
+        let subtraction = (num,callback)=>{
+            callback(num-3,false);
+        }
+        let multiplication = (num,callback)=>{
+            callback(num*5,false);
+        }
+        
+        addition(5, (addRes,flag)=>{
+        if(!flag){
+            subtraction(addRes,(subRes,flag)=>{      //for subtraction
+                if(!flag){
+                   multiplication(subRes,(mulRes, flag)=>{
+                    if(!flag){
+                        document.write(mulRes);
+                    }
+                   });
+                }
+            });
+        }
+    });
+</script>
+<script>
+    let promise1 = new Promise((resolve,reject)=>{
+        resolve(`data from spring boot/django/nodejs soon...!`);
+    });
+    promise1.then((posRes)=>{
+        document.write(posRes);
+    }).catch((errRes)=>{
+        document.write(errRes);
+    }).finally(()=>{
+        document.write("Promise completed Successfully!!!!!");
+    });
+</script>                   
+    
+       
+
+
+
+
+
+        
+        
+        
+    </body>
+</html>

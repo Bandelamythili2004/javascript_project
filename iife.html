@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>IIFE Example</title>
+    </head>
+    <body>
+        <!-- <script>
+            (function(){
+                console.log("welcome to IIFE!!!");
+            })()
+        </script> -->
+
+        <!-- <script>
+            let x =(function(){
+                return `Hello`;
+            })()
+            console.log(x);
+        </script> -->
+        <!-- <script>
+            let x =(function(param1){
+                return param1/2;
+            })(100);
+            console.log(x);
+        </script> -->
+        <!-- <script>
+            (
+                function(){
+                    let secret = 10000;
+                }
+            )()
+            console.log(secret);//Error
+        </script> -->
+        <!-- <script>
+            for(var i=1;i<=3;i++){
+                setTimeout(()=>{
+                    console.log(i);
+                },5000);                   // for var have bugs the predicted output is not get
+            }
+        </script> -->
+        <!-- <script>
+            for(let i=1;i<=3;i++){
+                setTimeout(()=>{
+                    console.log(i);
+                },5000);                      //1 2 3
+            }
+        </script> -->
+
+         <!-- <script>
+            for(var i=1;i<=3;i++){
+                (function(i){
+                     setTimeout(()=>{
+                    console.log(i);
+                },5000);
+
+                })(i)
+                                  
+            } 
+        </script> -->
+    </body>
+</html>

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Array Example</title>
+
+    </head>
+    <body>
+       <!---- <script>
+             let arr1 =  [10,20,30,40,50];
+            let e1 = arr1[0];
+            document.write(e1,`<br>`)
+
+            let e2 = arr1[1];
+            document.write(e2,`<br>`)
+
+            let e3 = arr1[2];
+            document.write(e3,`<br>`)
+
+            let e4 = arr1[3];
+            document.write(e4,`<br>`)
+
+            let e5 = arr1[4];
+            document.write(e5,`<br>`)
+        </script>-->
+       <!---- <script>
+            let arr1 = [100,200,300,400,500];
+            let n = arr1.length;
+            document.write(n,`<br>`)
+        </script>-->
+       <!---- <script>
+            let arr1 = [100,200,300,400,500];
+            let e1 = arr1.at(0);
+            let e11 = arr1.at(-5);
+            document.write(e1,e11,`<br>`);
+
+            let e2 = arr1.at(1);
+            let e22 = arr1.at(-4);
+            document.write(e2,e22,`<br>`);
+
+            let e3 = arr1.at(2);
+            let e33 = arr1.at(-3);
+            document.write(e3,e33,`<br>`);
+
+            let e4 = arr1.at(3);
+            let e44 = arr1.at(-2);
+            document.write(e4,e44,`<br>`);
+
+            let e5 = arr1.at(4);
+            let e55 = arr1.at(-1);
+            document.write(e5,e55,`<br>`);
+        </script>-->
+       <!---- <script>
+            let arr1 = [10,20,30,40,50];
+            let new_arr = arr1.map((element,index,array)=>{
+                return element*10;
+            });
+            document.write(new_arr ,`<br>`);          //100,200,300,400,500
+            document.write(arr1);                    //10,20,30,40,50
+        </script>--->
+        <!--<script>
+            let emps = [{"eid":111,"ename":"Emp1"},
+                        {"eid":222,"ename":"Emp2"},
+                        {"eid":333,"ename":"Emp3"},
+                        {"eid":444,"ename":"Emp4"},
+                        {"eid":555,"ename":"Emp5"}]
+            let new_arr = emps.map((element,index)=>{
+                     switch(index){
+                        case 0:
+                            return{...element,"esal":10000};
+                        case 1:
+                            return{...element,"esal":20000};
+                        case 2:
+                            return{...element,"esal":30000};
+                        case 3:
+                            return{...element,"esal":40000};
+                        case 4:
+                            return{...element,"esal":50000};
+                        default:
+                            break;
+                     }
+            });
+            console.table(new_arr);
+        </script>-->
+       <!---- <script>
+            let arr1 =[100,200,300,400,500];
+            let new_arr = arr1.filter((element,index)=>{
+                return element<=300;
+            });
+            console.log(new_arr);
+        </script>-->
+        <!--<script>
+            let arr1 =[20,30,40];
+            arr1.push(50);               //20,30,40,50
+            //document.write(arr1);
+
+            arr1.unshift(10);
+           // document.write(arr1);       //10,20,30,40,50
+
+           arr1.pop(50);
+           //document.write(arr1);       //10,20,30,40
+
+           arr1.shift(10);
+          // document.write(arr1);         //20,30,40
+
+        </script>-->
+       <!---- <script>
+            let arr1 = [10,20,30,40,50,60,70,80,90,100];
+            let x  =arr1.splice(3,3);
+            //document.write(x);             //40,50,60
+           // document.write(arr1);            //10,20,30,70,80,90,100
+           arr1.splice(4,2);
+          // document.write(arr1);            //10,20,30,70,100
+          arr1.splice(0,1);
+          //document.write(arr1);             //20,30,70,100
+          arr1.splice(3,1);
+          //document.write(arr1);              //20,30,70
+          arr1.splice(2,1,40,50,60,70,80,90,100);
+          //document.write(arr1);                //20,30,40,50,60,70,80,90,100
+          arr1.splice(0,0,10);
+          //document.write(arr1);      //10,20,30,40,50,60,70,80,90,100
+          </script>-->
+          <!--<script>
+            let arr1 = [10,20,30,40,50];
+            let i1 = arr1.findIndex((element,index)=>{
+                return element == 10;
+            });
+            //document.write(i1);      //0
+
+            let i2 = arr1.findIndex((element,index)=>{
+                return element == 20;
+            });
+            //document.write(i2);      //1
+
+            let i3 = arr1.findIndex((element,index)=>{
+                return element == 30;
+            });
+            //document.write(i3);      //2
+
+            let i4 = arr1.findIndex((element,index)=>{
+                return element == 40;
+            });
+            //document.write(i4);      //3
+
+            let i5 = arr1.findIndex((element,index)=>{
+                return element == 50;
+            });
+            //document.write(i5);      //4
+
+            let x = arr1.findIndex((element,index)=>{
+                return element == 100;
+            });
+            document.write(x);      //-1
+            
+
+          </script>-->
+          <!--<script>
+            let arr1 = [10,20,30,40,50];
+            arr1.splice(arr1.findIndex((element,index)=>{
+                return element == 10;
+            }),1);
+           // document.write(arr1);
+
+            arr1.splice(arr1.findIndex((element,index)=>{
+                return element == 20;
+            }),1);
+            //document.write(arr1);
+
+            arr1.splice(arr1.findIndex((element,index)=>{
+                return element == 30;
+            }),1);
+            //document.write(arr1);
+
+            arr1.splice(arr1.findIndex((element,index)=>{
+                return element == 40;
+            }),1);
+            document.write(arr1);
+          </script>-->
+          <!--<script>
+            let arr1 = [10,20,30,40,50,60,70,80,90,100];
+            console.log(arr1.slice(4,7) );//50,60,70
+            console.log(arr1.slice(0,2));//10,20
+            console.log(arr1.slice(0,1)); //10
+            console.log(arr1.slice(9)); //100
+            
+          </script>-->
+          <!--<script>
+            let arr1 = [10,20,30,40,50];
+            let x = arr1.find((element,index)=>{
+                return element == 30;
+            });
+            document.write(x);
+
+            let y = arr1.find((element,index)=>{
+                return element == 300;
+            });
+            document.write(y);
+          </script>-->
+         <!---- <script>
+            let arr1 = [10,20,30,40,50];
+            let x = arr1.includes(30);
+            document.write(x);
+            let y = arr1.includes(300);
+            document.write(y);
+          </script>--->
+          <!--<script>
+            let arr1 = [10,20,30,40,50];
+            let x = arr1.some((element,index)=>{
+                return element<=10;
+            });
+            document.write(x);
+            let y = arr1.some((element,index)=>{
+                return element<10;
+            });
+            document.write(y);
+          </script>-->
+          <!--<script>
+            let arr1 = [10,20,30,40,50];
+            let x = arr1.every((element,index)=>{
+                return element<=50;
+            });
+            document.write(x);
+            let y = arr1.every((element,index)=>{
+                return element<50;
+            });
+            document.write(y);
+
+          </script>-->
+         <!---- <script>
+            console.log(
+                "CareerIT".padStart(14,"*").padEnd(21,"*")
+            );
+            
+          </script>
+          <script>
+            let str = "js";
+            let res = str.repeat(3);
+            console.log(res);
+          </script>-->
+          <!--<script>
+            let arr1 = [10,10,10,10,10];
+            document.write(arr1.fill(20,1).fill(30,2,3).fill(40,3).fill(50,4));
+          </script>-->
+          <!--<script>
+            let arr1 = [[[[[[[[[[[[[1]]]]]]]]]]]],
+                       [[[[[[[[[[[[[[[2]]]]]]]]]]]]]]],
+                       [[[[[[[[[[[[3]]]]]]]]]]]]];
+            let new_arr = arr1.flat(Infinity);
+            document.write(new_arr);
+            let arr2 = [1,2,,4];
+            let new_arr1 = arr2.flat(Infinity);
+            document.write(new_arr1);
+
+          </script>-->
+          <!--<script>
+            let arr1 = [1,2,3];
+            let arr2 = ["one","two","three"];
+            let new_arr = arr1.flatMap((element,index)=>{
+                return [element,arr2[index]];
+            });
+            document.write(new_arr);
+          </script>-->
+         <!---- <script>                                               //29/12/25
+            let str = "welcome to javascript";
+            let x = str.substr(0,7);
+            document.write(x);
+
+            let x1 = str.substr(-21,7);
+            document.write(x1);
+
+            let y = str.substr(8,2);
+            document.write(y);
+            
+          </script>--->
+          <!--<script>
+            let str = "welcome to reactjs";
+            let x = str.substring(0,7);
+            document.write(x);
+            let y = str.substring(8,10);
+            document.write(y);
+            let z = str.substring(11);
+            document.write(z);
+            let x1 = str.substring(-10,3);
+            document.write(x1);                         //wel
+            let y1 = str.substring(13,6);
+            document.write(y1);                         //e to re
+          </script>-->
+         <!---- <script>
+            let arr1 = [10,20,30,40,50,60,70,80,90,100];
+            arr1.copyWithin(3,7);
+            console.log(arr1);
+            let arr2 = [10,20,30,40,50,60,70,80,90,100];
+            arr2.copyWithin(4,6);
+            console.log(arr2);
+            let arr3 = [10,20,30,40,50,60,70,80,90,100];
+            arr3.copyWithin(3,5,8);
+            console.log(arr3);
+          </script>--->
+          <!--<script>
+            let arr1 = [10,50,20,40,30];
+            let new_arr1 = arr1.sort((num1,num2)=>{
+                return num1 - num2;
+            });
+            console.log(new_arr1);
+            console.log(new_arr1[0]);
+            console.log(new_arr1[1]);
+            console.log(new_arr1[new_arr1.length-1]);
+             console.log(new_arr1[new_arr1.length-2]);
+          </script>-->
+          <!--<script>
+            let arr1 = [10,50,20,40,30];
+            let new_arr1 = arr1.sort((num1,num2)=>{
+                return num2 - num1;
+            });
+            console.log(new_arr1);
+            console.log(new_arr1[0]);
+            console.log(new_arr1[1]);
+            console.log(new_arr1[new_arr1.length-1]);
+            console.log(new_arr1[new_arr1.length-2]);
+          </script>-->
+          <!--<script>
+            let arr1 = [10,20,30,10,20,30,40];
+            let new_arr = arr1.filter((element,index)=>{
+                return arr1.indexOf(element) == index;
+            });
+            console.log(new_arr);
+          </script>-->
+          <!--<script>
+            let arr2 = [10,20,30,10,20,30,40];
+            let new_arr = arr2.filter((element,index))=>{
+                return arr2.indexOf(element) == index ;
+
+                </script>-->
+            <!---- <script>
+                    let arr1  = [10,20,30,10,10,20];
+                    let i1 = arr1.lastIndexOf(10);
+                    console.log(i1);
+                    let i2 = arr1.lastIndexOf(20);
+                    document.write(i2);
+                    console.log(40);
+                </script>-->
+                <!--<script>
+                    let  arr1 = [10,20,30];
+                    let arr2 = [40,50,60];
+                </script>-->
+                <!--<script>
+                    let arr1 = [10,20,30,40,50];
+                    let [e1,e2,...arr2] = arr1;
+                    let [e3,...arr3] = arr1;
+                    let[e4,...arr4] = arr1;
+                    let [e5] = arr4;
+                    console.log(e1,e2,e3,e4,e5);
+                </script>-->
+               <!---- <script>
+                    let arr1 = [10,20,30,40,50];
+                    delete arr1[2];
+                    let n1 = arr1.length;
+                    console.log(n1);
+                     delete arr1[0];
+                     let n2 = arr1.length;
+                     console.log(n2);
+                     console.log(arr1);
+                </script>-->
+                <!--<script>
+                    let arr1 = ["js","to","Bye","Bye"];
+                    let str = arr1.reduceRight((accumulator,nextElement)=>{
+                        return accumulator+""+nextElement;
+                    });
+                    console.log(str);
+                </script>-->
+                <!--<script>
+                    let arr1 = [1,2];
+                    let xerox = [...arr1];
+                    arr1.push(3);
+
+                    console.log(arr1);
+                    console.log(xerox);
+
+                    xerox.push(4);
+
+                    console.log(arr1);
+                    console.log(xerox);
+
+                    let arr2 = [[1,2]];
+                    let xerox1 = [...arr2];
+
+                    arr2[0][0] = 100;
+
+                    console.log(arr2);
+                    console.log(xerox1);
+                </script>-->
+                <!--<script>
+                    let arr1 = [1,2];
+                    let arr2 = arr1;
+                    arr1.push(3);
+                    console.log(arr1);
+                    console.log(arr2);
+                </script>-->
+        
+
+
+    </body>
+</html>

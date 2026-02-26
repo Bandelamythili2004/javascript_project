@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Generator Function</title>
+    </head>
+    <body>
+        <!-- <script>
+            function *test_func(){
+                yield 100;
+                yield 200;
+                yield 300
+            }
+            let cursor=test_func();
+            console.log(cursor.next());
+            console.log(cursor.next());
+            console.log(cursor.next());
+            console.log(cursor.next());
+
+        </script> -->
+
+        <!-- <script>
+            function *test_func(){
+                yield 100;
+                yield 200;
+
+            }
+            for(let x of test_func()){
+                console.log(x);
+            }
+        </script> -->
+        <script>
+            function *test_func(){
+                yield 100;
+                yield 200;
+                yield 300;
+                return 400;
+                yield 500;
+            }
+            let cursor=test_func();
+            console.log(cursor.next());
+            console.log(cursor.next());
+            console.log(cursor.next());
+            console.log(cursor.next());
+            console.log(cursor.next());
+        </script>
+    </body>
+</html>
